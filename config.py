@@ -8,7 +8,7 @@ PDF_DIR: Path = PROJECT_ROOT
 VECTOR_STORE_DIR: Path = PROJECT_ROOT / "data" / "vector_store"
 VECTOR_STORE_DIR.mkdir(parents=True, exist_ok=True)
 
-LLM_MODEL: str = "models/gemini-2.5-pro"
+LLM_MODEL: str = "models/gemini-3.5-flash-lite"
 EMBEDDING_MODEL: str = "models/embedding-001"
 LLM_TEMPERATURE: float = 0.3
 
